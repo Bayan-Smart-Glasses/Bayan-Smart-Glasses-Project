@@ -1,1 +1,18 @@
+# Speech To Text System Configuration
 
+audio:
+  sample_rate: 16000
+  channels: 1
+  duration: 5
+
+speech_recognition:
+  language: "en-US"
+  model: "google"
+
+translation:
+  source_language: "en"
+  target_language: "ar"
+
+system:
+  project_name: "Bayan Smart Glasses"
+  version: "1.0"
