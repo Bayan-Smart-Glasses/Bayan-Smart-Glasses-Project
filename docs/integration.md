@@ -12,9 +12,7 @@ The goal is to integrate audio processing, AI models, backend services, and the 
 
 The integration flow is:
 
-User
-↓
-Mobile Application
+User Speech
 ↓
 Audio Capture Module
 ↓
@@ -24,7 +22,9 @@ Text Processing Module
 ↓
 Backend Services
 ↓
-Mobile Application Display
+Mobile Application
+↓
+Smart Glasses Display
 ↓
 Smart Glasses Output
 
