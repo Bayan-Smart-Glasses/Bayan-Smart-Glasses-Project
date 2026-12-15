@@ -28,3 +28,15 @@ The hardware system is designed to support real-time communication assistance fo
 - Low power optimization
 
 ## Hardware Architecture
+
+
+## Current Status
+
+🚧 Hardware prototype under development.
+
+## Future Improvements
+
+- Custom PCB design
+- Battery optimization
+- Smaller wearable design
+- Improved connectivity
