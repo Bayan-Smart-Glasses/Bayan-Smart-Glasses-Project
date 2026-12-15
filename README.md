@@ -54,3 +54,31 @@ All project documents, including:
 - Presentations
 
 are available in the `docs` folder.
+
+## Project Status
+
+🚧 Bayān Smart Glasses is currently under development.
+
+Implemented:
+- Project documentation
+- UI/UX prototype
+- Business Model Canvas
+- Backend structure
+- AI system planning
+
+
+In Progress:
+- Speech recognition integration
+- Mobile application
+- Hardware prototype
+
+
+Planned:
+- Real-time glasses display
+- Cloud integration
+- Advanced AI features
+
+
+## Future Vision
+
+Bayān aims to become an intelligent assistive wearable solution that improves communication accessibility for deaf and hard-of-hearing users.
