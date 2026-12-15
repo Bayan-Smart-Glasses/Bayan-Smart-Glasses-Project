@@ -276,6 +276,8 @@ GitHub:
 https://github.com/Bayan-Smart-Glasses
 ---
 
+---
+
 ## UI/UX Design
 
 The Bayān Smart Glasses user interface was designed using Figma.
@@ -288,6 +290,10 @@ The design includes:
 - Accessibility-focused UI design
 
 Figma Prototype:
+
+[View Bayān Smart Glasses Figma Design](https://www.figma.com/design/H0ouvEq7zYbsNF26z8F1nR/Connect-Smart-Glasses?node-id=38-16&t=BxGUExOruoUnZUL9-1)
+
+---
 
 [View Bayān Smart Glasses Figma Design](PUT_YOUR_FIGMA_LINK_HERE)
 
